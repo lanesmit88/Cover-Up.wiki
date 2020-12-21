@@ -1,0 +1,1 @@
+![Our Database Schema](https://github.com/rhwebster/forgetMeNot/blob/master/images/schema.png)
