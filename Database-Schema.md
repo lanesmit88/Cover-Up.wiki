@@ -1,4 +1,4 @@
-![The Database Schema](https://github.com/lanesmit88/Cover-Up/blob/main/drawSQL-export-2020-12-21_16_15.png)
+![The Database Schema](https://github.com/lanesmit88/Cover-Up/blob/main/images/drawSQL-export-2020-12-21_16_15.png)
 
 ## Users
 * Unique index on email.
