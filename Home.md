@@ -7,3 +7,6 @@ Cover Up, an a/A student solo project made by aspiring software engineer [Lane S
 
 ## [Database Schema](./database-schema)
   * The schema that shows the database structures, the tables and their relations
+
+## [README.md](./README.md)
+  * Instructions on how to launch the Cover Up application
